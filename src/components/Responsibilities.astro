@@ -1,0 +1,95 @@
+---
+const responsibilities = [
+  {
+    number: "01",
+    title: "Monitor Security Alerts",
+    description:
+      "Monitor security systems and investigate alerts for potentially malicious activity.",
+  },
+  {
+    number: "02",
+    title: "Investigate Threats",
+    description:
+      "Analyze security data and investigate suspicious activity to determine whether a genuine threat exists.",
+  },
+  {
+    number: "03",
+    title: "Respond to Incidents",
+    description:
+      "Identify, investigate, contain, and mitigate security incidents while reducing their potential impact.",
+  },
+  {
+    number: "04",
+    title: "Assess Vulnerabilities",
+    description:
+      "Conduct vulnerability assessments and identify weaknesses in systems, networks, and security controls.",
+  },
+  {
+    number: "05",
+    title: "Develop Security Policies",
+    description:
+      "Help develop and implement security policies, procedures, and organizational controls.",
+  },
+  {
+    number: "06",
+    title: "Analyze Threat Intelligence",
+    description:
+      "Interpret security information to identify emerging threats and develop appropriate mitigation strategies.",
+  },
+  {
+    number: "07",
+    title: "Collaborate Across Teams",
+    description:
+      "Work with IT, HR, legal, and other organizational teams when developing and implementing security procedures.",
+  },
+  {
+    number: "08",
+    title: "Improve Security Posture",
+    description:
+      "Use assessments, incidents, and threat information to improve an organization's overall security.",
+  },
+];
+---
+
+<section
+  id="responsibilities"
+  class="border-b border-[#29352d] px-6 py-16 sm:px-10 lg:px-14"
+>
+  <div class="mb-10 flex items-center justify-between border-b border-[#29352d] pb-3">
+    <div class="flex items-center gap-3">
+      <span class="text-[#9bbc0f]">&gt;</span>
+
+      <h2 class="text-xs font-semibold tracking-[0.16em] text-[#9bbc0f]">
+        MODULE: RESPONSIBILITY MATRIX
+      </h2>
+    </div>
+
+    <span class="hidden text-[10px] tracking-widest text-[#718078] sm:block">
+      OPS-004
+    </span>
+  </div>
+
+  <div class="grid gap-px border border-[#29352d] bg-[#29352d] sm:grid-cols-2">
+    {
+      responsibilities.map((item) => (
+        <article class="responsibility-card bg-[#101612] p-6">
+          <div class="flex items-start gap-5">
+            <span class="text-[10px] text-[#9bbc0f]">
+              {item.number}
+            </span>
+
+            <div>
+              <h3 class="text-sm text-[#d5ddd7]">
+                {item.title}
+              </h3>
+
+              <p class="mt-3 text-xs leading-6 text-[#8d9991]">
+                {item.description}
+              </p>
+            </div>
+          </div>
+        </article>
+      ))
+    }
+  </div>
+</section>

@@ -1,0 +1,42 @@
+---
+interface Props {
+  src: string;
+  alt: string;
+  label?: string;
+  caption?: string;
+}
+
+const {
+  src,
+  alt,
+  label = "SYSTEM VISUAL",
+  caption,
+} = Astro.props;
+---
+
+<section class="px-6 py-10 sm:px-10 lg:px-14">
+  <figure class="terminal-image">
+    <div class="terminal-image-frame">
+      <img
+        src={src}
+        alt={alt}
+        loading="lazy"
+      />
+
+      <div class="terminal-image-overlay"></div>
+
+      <div class="terminal-image-label">
+        <span>&gt;</span>
+        {label}
+      </div>
+    </div>
+
+    {
+      caption && (
+        <figcaption>
+          {caption}
+        </figcaption>
+      )
+    }
+  </figure>
+</section>

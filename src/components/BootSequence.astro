@@ -1,0 +1,35 @@
+---
+---
+
+<div
+  id="boot-sequence"
+  class="fixed inset-0 z-[10000] flex items-center justify-center bg-[#080b09] px-6 transition-opacity duration-700"
+  aria-hidden="true"
+>
+  <div class="w-full max-w-2xl font-mono">
+    <div class="mb-8 flex items-center gap-3 border-b border-[#29352d] pb-4">
+      <span class="text-[#9bbc0f]">&gt;</span>
+      <span class="text-xs tracking-[0.16em] text-[#d5ddd7]">
+        CAREER TERMINAL
+      </span>
+      <span class="text-xs text-[#718078]">v1.0</span>
+    </div>
+
+    <div id="boot-output" class="space-y-2 text-xs leading-6">
+      <!-- Populated by JavaScript -->
+    </div>
+
+    <div class="mt-8 h-px overflow-hidden bg-[#29352d]">
+      <div
+        id="boot-progress"
+        class="h-full w-0 bg-[#9bbc0f] transition-all duration-300"
+      >
+      </div>
+    </div>
+
+    <div class="mt-3 flex justify-between text-[10px] tracking-widest">
+      <span class="text-[#718078]">INITIALIZATION</span>
+      <span id="boot-percentage" class="text-[#9bbc0f]">0%</span>
+    </div>
+  </div>
+</div>

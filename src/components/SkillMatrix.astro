@@ -1,0 +1,82 @@
+---
+const technicalSkills = [
+  "Cybersecurity",
+  "Incident Response",
+  "Threat Intelligence",
+  "IT Infrastructure",
+  "Networking",
+  "Linux",
+  "Windows Server",
+  "Bash",
+  "PowerShell",
+  "Python",
+  "SIEM",
+  "Network Monitoring",
+  "Vulnerability Scanning",
+];
+
+const softSkills = [
+  "Analytical Thinking",
+  "Problem Solving",
+  "Attention to Detail",
+  "Communication",
+  "Teamwork",
+];
+---
+
+<section id="skills" class="border-b border-[#29352d] px-6 py-16 sm:px-10 lg:px-14">
+  <div class="mb-10 flex items-center justify-between border-b border-[#29352d] pb-3">
+    <div class="flex items-center gap-3">
+      <span class="text-[#9bbc0f]">&gt;</span>
+      <h2 class="text-xs font-semibold tracking-[0.16em] text-[#9bbc0f]">
+        MODULE: SKILL MATRIX
+      </h2>
+    </div>
+
+    <span class="hidden text-[10px] tracking-widest text-[#718078] sm:block">
+      SKILLS-002
+    </span>
+  </div>
+
+  <div class="grid gap-8 lg:grid-cols-2">
+    <div class="border border-[#29352d] bg-[#0d120f]">
+      <div class="border-b border-[#29352d] px-5 py-4">
+        <h3 class="text-xs font-semibold tracking-[0.12em] text-[#d5ddd7]">
+          TECHNICAL SKILLS
+        </h3>
+      </div>
+
+      <div class="grid gap-px bg-[#29352d] sm:grid-cols-2">
+        {
+          technicalSkills.map((skill, index) => (
+            <div class="flex items-center gap-3 bg-[#101612] px-4 py-3">
+              <span class="text-[10px] text-[#718078]">
+                {String(index + 1).padStart(2, "0")}
+              </span>
+              <span class="text-xs text-[#a8b3ac]">{skill}</span>
+            </div>
+          ))
+        }
+      </div>
+    </div>
+
+    <div class="border border-[#29352d] bg-[#0d120f]">
+      <div class="border-b border-[#29352d] px-5 py-4">
+        <h3 class="text-xs font-semibold tracking-[0.12em] text-[#d5ddd7]">
+          SOFT SKILLS
+        </h3>
+      </div>
+
+      <div class="space-y-1 p-4">
+        {
+          softSkills.map((skill) => (
+            <div class="flex items-center gap-3 border border-[#29352d] px-4 py-3">
+              <span class="text-[#9bbc0f]">[✓]</span>
+              <span class="text-xs text-[#a8b3ac]">{skill}</span>
+            </div>
+          ))
+        }
+      </div>
+    </div>
+  </div>
+</section>

@@ -1,0 +1,49 @@
+---
+const industries = [
+  ["GOV", "Government Agencies"],
+  ["CORP", "Private Companies"],
+  ["NPO", "Non-Profit Organizations"],
+  ["FIN", "Financial Institutions"],
+  ["MED", "Healthcare Organizations"],
+  ["EDU", "Education Institutions"],
+];
+---
+
+<section id="environment" class="border-b border-[#29352d] px-6 py-16 sm:px-10 lg:px-14">
+  <div class="mb-10 flex items-center justify-between border-b border-[#29352d] pb-3">
+    <div class="flex items-center gap-3">
+      <span class="text-[#9bbc0f]">&gt;</span>
+      <h2 class="text-xs font-semibold tracking-[0.16em] text-[#9bbc0f]">
+        MODULE: CAREER ENVIRONMENT
+      </h2>
+    </div>
+
+    <span class="hidden text-[10px] tracking-widest text-[#718078] sm:block">
+      CAREERS-005
+    </span>
+  </div>
+
+  <div class="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+    {
+      industries.map(([code, industry]) => (
+        <div class="group border border-[#29352d] bg-[#101612] p-6 transition hover:border-[#3d5143]">
+          <div class="mb-8 flex justify-between">
+            <span class="text-2xl font-semibold text-[#9bbc0f]">
+              {code}
+            </span>
+
+            <span class="text-[#3d5143]">///</span>
+          </div>
+
+          <h3 class="text-sm text-[#d5ddd7]">
+            {industry}
+          </h3>
+
+          <p class="mt-2 text-[10px] tracking-wider text-[#718078]">
+            POTENTIAL EMPLOYMENT SECTOR
+          </p>
+        </div>
+      ))
+    }
+  </div>
+</section>

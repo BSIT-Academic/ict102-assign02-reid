@@ -1,0 +1,707 @@
+---
+import "../styles/global.css";
+
+import BootSequence from "../components/BootSequence.astro";
+import SystemDiagnostics from "../components/SystemDiagnostics.astro";
+
+import CareerProfile from "../components/CareerProfile.astro";
+import RoleOverview from "../components/RoleOverview.astro";
+import JobTitles from "../components/JobTitles.astro";
+import Responsibilities from "../components/Responsibilities.astro";
+
+import SkillMatrix from "../components/SkillMatrix.astro";
+import Certifications from "../components/Certifications.astro";
+import TechnologyGrid from "../components/TechnologyGrid.astro";
+import CareerEnvironment from "../components/CareerEnvironment.astro";
+
+import PathwayMap from "../components/PathwayMap.astro";
+import CareerPathway from "../components/CareerPathway.astro";
+
+import ImageBreak from "../components/ImageBreak.astro";
+import Reflection from "../components/Reflection.astro";
+import Sources from "../components/Sources.astro";
+import CommandTerminal from "../components/CommandTerminal.astro";
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+
+    <meta
+      name="viewport"
+      content="width=device-width"
+    />
+
+    <meta
+      name="author"
+      content="cieloforge"
+    />
+
+    <meta
+      name="description"
+      content="Cybersecurity Analyst Career Pathway Profile"
+    />
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+
+    <title>
+      Career Terminal // Cybersecurity Analyst
+    </title>
+  </head>
+
+  <body>
+    <!-- Terminal boot sequence -->
+    <BootSequence />
+
+    <!-- CRT visual layer -->
+    <div
+      class="crt-overlay"
+      aria-hidden="true"
+    ></div>
+
+    <main class="terminal">
+
+      <!-- ========================================================= -->
+      <!-- TERMINAL HEADER                                           -->
+      <!-- ========================================================= -->
+
+      <header class="terminal-header">
+
+        <div class="terminal-brand">
+          <span class="prompt-symbol">&gt;</span>
+
+          <span>
+            CAREER TERMINAL
+          </span>
+
+          <span class="version">
+            v1.0
+          </span>
+        </div>
+
+        <div class="system-status">
+          <span class="status-indicator"></span>
+
+          SYSTEM: ONLINE
+        </div>
+
+      </header>
+
+
+      <!-- ========================================================= -->
+      <!-- HERO / CAREER IDENTIFICATION                              -->
+      <!-- ========================================================= -->
+
+      <section class="hero">
+
+        <div class="boot-line">
+          <span class="text-[#9bbc0f]">
+            kaiden@career-terminal
+          </span>
+
+          <span class="text-[#718078]">
+            :
+          </span>
+
+          <span class="text-[#d5ddd7]">
+            ~
+          </span>
+
+          <span class="text-[#718078]">
+            $
+          </span>
+
+          <span class="text-[#a8b3ac]">
+            ./load-career-profile
+          </span>
+
+          <span class="cursor"></span>
+        </div>
+
+
+        <div class="hero-content">
+
+          <p class="eyebrow">
+            CAREER PROFILE // 001
+          </p>
+
+          <h1 class="text-terminal-glow">
+            CYBERSECURITY<br />
+            ANALYST
+          </h1>
+
+          <p class="hero-subtitle">
+            DIGITAL DEFENSE // THREAT ANALYSIS // INCIDENT RESPONSE
+          </p>
+
+        </div>
+
+
+        <div class="mt-10 max-w-xl border-l border-[#3d5143] pl-5">
+
+          <div class="space-y-2 text-[11px] leading-6">
+
+            <p>
+              <span class="text-[#9bbc0f]">&gt;</span>
+              PROFILE TYPE:
+              <span class="text-[#d5ddd7]">
+                CAREER PATHWAY
+              </span>
+            </p>
+
+            <p>
+              <span class="text-[#9bbc0f]">&gt;</span>
+              SPECIALIZATION:
+              <span class="text-[#d5ddd7]">
+                CYBERSECURITY
+              </span>
+            </p>
+
+            <p>
+              <span class="text-[#9bbc0f]">&gt;</span>
+              CURRENT STATUS:
+              <span class="text-[#9bbc0f]">
+                STUDENT // BSIT
+              </span>
+            </p>
+
+          </div>
+
+        </div>
+
+
+        <!-- Quick summary -->
+        <div
+          class="mt-10 grid max-w-3xl gap-px border border-[#29352d] bg-[#29352d] sm:grid-cols-3"
+        >
+
+          <div class="bg-[#0d120f] p-4">
+
+            <p class="text-[9px] tracking-widest text-[#718078]">
+              PROFILE
+            </p>
+
+            <p class="mt-2 text-xs text-[#d5ddd7]">
+              CYBERSECURITY
+            </p>
+
+          </div>
+
+
+          <div class="bg-[#0d120f] p-4">
+
+            <p class="text-[9px] tracking-widest text-[#718078]">
+              CAREER TRACK
+            </p>
+
+            <p class="mt-2 text-xs text-[#d5ddd7]">
+              BSIT → SOC → ANALYST
+            </p>
+
+          </div>
+
+
+          <div class="bg-[#0d120f] p-4">
+
+            <p class="text-[9px] tracking-widest text-[#718078]">
+              SYSTEM
+            </p>
+
+            <p class="mt-2 text-xs text-[#9bbc0f]">
+              ONLINE
+            </p>
+
+          </div>
+
+        </div>
+
+      </section>
+
+
+      <!-- ========================================================= -->
+      <!-- QUICK STATUS                                              -->
+      <!-- ========================================================= -->
+
+      <section
+        class="status-grid"
+        aria-label="Career status"
+      >
+
+        <article class="terminal-panel">
+
+          <div class="panel-header">
+            <span>
+              SYSTEM STATUS
+            </span>
+
+            <span class="panel-code">
+              SYS-001
+            </span>
+          </div>
+
+          <div class="status-list">
+
+            <div class="status-row">
+              <span>STATUS</span>
+              <strong class="online">
+                ONLINE
+              </strong>
+            </div>
+
+            <div class="status-row">
+              <span>NETWORK</span>
+              <strong>
+                MONITORED
+              </strong>
+            </div>
+
+            <div class="status-row">
+              <span>THREAT</span>
+              <strong>
+                CONTROLLED
+              </strong>
+            </div>
+
+          </div>
+
+        </article>
+
+
+        <article class="terminal-panel">
+
+          <div class="panel-header">
+
+            <span>
+              CAREER TRACK
+            </span>
+
+            <span class="panel-code">
+              CRT-001
+            </span>
+
+          </div>
+
+          <div class="career-track">
+
+            <span>EDUCATION</span>
+            <strong>BSIT</strong>
+
+            <span>FIELD</span>
+            <strong>CYBERSECURITY</strong>
+
+            <span>TARGET ROLE</span>
+            <strong>ANALYST</strong>
+
+          </div>
+
+        </article>
+
+      </section>
+
+
+      <!-- ========================================================= -->
+      <!-- SYSTEM DIAGNOSTICS                                       -->
+      <!-- ========================================================= -->
+
+      <SystemDiagnostics />
+
+
+      <!-- ========================================================= -->
+      <!-- NAVIGATION                                                -->
+      <!-- ========================================================= -->
+
+      <nav
+        class="terminal-nav"
+        aria-label="Career profile navigation"
+      >
+
+        <div class="terminal-hint">
+
+          <span>&gt;</span>
+
+          NAVIGATION READY
+
+          <span class="terminal-hint-separator">
+            |
+          </span>
+
+          KEYS [0–9] AVAILABLE
+
+        </div>
+
+
+        <a href="#profile">
+          [01] PROFILE
+        </a>
+
+        <a href="#role">
+          [02] ROLE
+        </a>
+
+        <a href="#jobs">
+          [03] JOB TITLES
+        </a>
+
+        <a href="#responsibilities">
+          [04] RESPONSIBILITIES
+        </a>
+
+        <a href="#skills">
+          [05] SKILLS
+        </a>
+
+        <a href="#certifications">
+          [06] EDUCATION
+        </a>
+
+        <a href="#tools">
+          [07] TOOLS
+        </a>
+
+        <a href="#environment">
+          [08] CAREERS
+        </a>
+
+        <a href="#pathway">
+          [09] PATHWAY
+        </a>
+
+        <a href="#reflection">
+          [10] REFLECTION
+        </a>
+
+        <a href="#sources">
+          [11] SOURCES
+        </a>
+
+        <a href="#terminal">
+          [12] SHELL
+        </a>
+
+      </nav>
+
+
+      <!-- ========================================================= -->
+      <!-- SESSION BAR                                               -->
+      <!-- ========================================================= -->
+
+      <div class="system-bar">
+
+        <span>
+          <span class="system-bar-label">
+            SESSION
+          </span>
+
+          CAREER_PROFILE
+        </span>
+
+
+        <span>
+          <span class="system-bar-label">
+            SECURITY
+          </span>
+
+          MONITORED
+        </span>
+
+
+        <span>
+          <span class="system-bar-label">
+            MODULES
+          </span>
+
+          11/11
+        </span>
+
+
+        <span
+          class="system-bar-clock"
+          id="system-clock"
+        >
+          --:--:--
+        </span>
+
+      </div>
+
+
+      <!-- ========================================================= -->
+      <!-- 01 — CAREER PROFILE                                       -->
+      <!-- ========================================================= -->
+
+      <CareerProfile
+        class="CareerProfile-section"
+        id="profile"
+      />
+
+
+
+      <!-- ========================================================= -->
+      <!-- 02 — WHAT THE ROLE DOES                                   -->
+      <!-- ========================================================= -->
+
+      <RoleOverview
+        class="RoleOverview-section"
+        id="role"
+      />
+
+
+
+      <!-- ========================================================= -->
+      <!-- 03 — COMMON JOB TITLES                                    -->
+      <!-- ========================================================= -->
+
+      <JobTitles
+        class="JobTitles-section"
+        id="jobs"
+      />
+
+
+
+      <!-- ========================================================= -->
+      <!-- 04 — COMMON RESPONSIBILITIES                              -->
+      <!-- ========================================================= -->
+
+      <Responsibilities
+        class="Responsibilities-section"
+        id="responsibilities"
+      />
+
+
+
+      <!-- ========================================================= -->
+      <!-- VISUAL BREAK                                              -->
+      <!-- ========================================================= -->
+
+      <ImageBreak
+        src="network-rack.jpeg"
+        alt="Network and server infrastructure"
+        label="VISUAL // NETWORK INFRASTRUCTURE"
+      />
+
+
+
+      <!-- ========================================================= -->
+      <!-- 05 — SKILLS                                               -->
+      <!-- ========================================================= -->
+
+      <SkillMatrix
+        class="SkillMatrix-section"
+        id="skills"
+      />
+
+
+
+      <!-- ========================================================= -->
+      <!-- 06 — EDUCATION & CERTIFICATIONS                           -->
+      <!-- ========================================================= -->
+
+      <Certifications
+        class="Certifications-section"
+        id="certifications"
+      />
+
+
+
+      <!-- ========================================================= -->
+      <!-- 07 — TOOLS & TECHNOLOGIES                                 -->
+      <!-- ========================================================= -->
+
+      <TechnologyGrid
+        class="TechnologyGrid-section"
+        id="tools"
+      />
+
+
+
+      <!-- ========================================================= -->
+      <!-- 08 — EMPLOYMENT OPPORTUNITIES                             -->
+      <!-- ========================================================= -->
+
+      <CareerEnvironment
+        class="CareerEnvironment-section"
+        id="environment"
+      />
+
+
+
+      <!-- ========================================================= -->
+      <!-- 09 — CAREER PATHWAY                                       -->
+      <!-- ========================================================= -->
+
+      <section
+        id="pathway"
+        aria-labelledby="pathway-heading"
+      >
+
+        <div class="section-marker">
+          &gt; MODULE: CAREER PATHWAY
+        </div>
+
+        <div class="sr-only">
+          <h2 id="pathway-heading">
+            Career Pathway
+          </h2>
+        </div>
+
+        <PathwayMap />
+
+        <CareerPathway />
+
+      </section>
+
+
+
+      <!-- ========================================================= -->
+      <!-- VISUAL BREAK                                              -->
+      <!-- ========================================================= -->
+
+      <ImageBreak
+        src="cool-retro-map.webp"
+        alt="Retro computer terminal"
+        label="VISUAL // CAREER TERMINAL"
+      />
+
+
+
+      <!-- ========================================================= -->
+      <!-- 10 — PERSONAL REFLECTION                                  -->
+      <!-- ========================================================= -->
+
+      <Reflection
+        class="Reflection-section"
+        id="reflection"
+      />
+
+
+
+      <!-- ========================================================= -->
+      <!-- 11 — SOURCES                                              -->
+      <!-- ========================================================= -->
+
+      <Sources
+        class="Sources-section"
+        id="sources"
+      />
+
+      <!-- ========================================================= -->
+      <!-- TERMINAL INTERFACE                                       -->
+      <!-- ========================================================= -->
+
+      <CommandTerminal />
+
+      <!-- ========================================================= -->
+      <!-- FOOTER                                                    -->
+      <!-- ========================================================= -->
+
+      <footer class="border-t border-[#29352d] px-6 py-8 sm:px-10 lg:px-14">
+
+        <div class="flex flex-col gap-4 text-[9px] tracking-widest text-[#718078] sm:flex-row sm:items-center sm:justify-between">
+
+          <span>
+            CAREER TERMINAL // BSIT
+          </span>
+
+          <span>
+            PROFILE STATUS:
+            <span class="text-[#9bbc0f]">
+              ACTIVE
+            </span>
+          </span>
+
+          <span>
+            END OF TRANSMISSION
+          </span>
+
+        </div>
+        <div class="flex flex-col gap-4 text-[9px] tracking-widest text-[#718078] sm:flex-row sm:items-center sm:justify-between">
+          <a href="#">Constructed by CieloForge</a>
+          <a href="https://github.com/BSIT-Academic/ict102-assign02-reid/tree/main">
+            PUBLIC REPOSITORY:
+            <span class="text-[#9bbc0f]">
+              SOURCE FILES
+            </span>
+          </a>
+          <a href="https://ict102-a02.cieloforge.com">All Rights Reserved © 2026 CieloForge</a>
+        </div>
+      </footer>
+
+    </main>
+
+
+    <!-- =========================================================== -->
+    <!-- BOOT SCRIPT                                                 -->
+    <!-- =========================================================== -->
+
+    <script>
+      import { initializeBootSequence } from "../scripts/boot";
+      
+
+      if (document.readyState === "loading") {
+
+        document.addEventListener(
+          "DOMContentLoaded",
+          initializeBootSequence,
+          { once: true },
+        );
+
+      } else {
+
+        initializeBootSequence();
+
+      }
+    </script>
+
+
+    <!-- =========================================================== -->
+    <!-- TERMINAL SCRIPT                                             -->
+    <!-- =========================================================== -->
+
+    <script>
+      // Removed as dones't make for static single HTML file work well
+      // import {
+      //   initializeTerminal,
+      //   initializeSectionReveal,
+      //   initializeKeyboardNavigation,
+      // } from "../scripts/terminal";
+
+      import {
+        initializeTerminal,
+        initializeSectionReveal,
+        initializeKeyboardNavigation,
+      } from "../scripts/terminal";
+
+      //import { initializeCommands } from "../scripts/commands";
+      import { initializeCommands } from "../scripts/commands";
+
+
+      const initializePage = () => {
+
+        initializeTerminal();
+
+        initializeSectionReveal();
+
+        initializeKeyboardNavigation();
+
+        initializeCommands();
+
+      };
+
+
+      if (document.readyState === "loading") {
+
+        document.addEventListener(
+          "DOMContentLoaded",
+          initializePage,
+          { once: true },
+        );
+
+      } else {
+
+        initializePage();
+
+      }
+    </script>
+
+  </body>
+</html>

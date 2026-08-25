@@ -1,0 +1,54 @@
+---
+const stages = [
+  ["01", "BSIT 1", "FOUNDATION"],
+  ["02", "BSIT 3-4 & SECURITY", "SPECIALIZATION"],
+  ["03", "BSIT 4 & OJT", "EXPERIENCE"],
+  ["04", "IT WORKFORCE", "ENTRY"],
+  ["05", "SOC ANALYST", "OPERATIONS"],
+  ["06", "CYBERSECURITY", "ANALYST"],
+];
+---
+
+<section class="px-6 py-12 sm:px-10 lg:px-14">
+  <div class="overflow-x-auto border border-[#29352d] bg-[#0a0e0b] p-6">
+    <div class="min-w-[760px]">
+      <div class="mb-8 flex items-center justify-between">
+        <span class="text-[9px] tracking-[0.16em] text-[#718078]">
+          CAREER PROGRESSION MAP
+        </span>
+
+        <span class="text-[9px] text-[#9bbc0f]">
+          START → TARGET
+        </span>
+      </div>
+
+      <div class="flex items-center">
+        {
+          stages.map((stage, index) => (
+            <>
+              <div class="path-map-node group">
+                <div class="path-map-number">
+                  {stage[0]}
+                </div>
+
+                <p class="mt-3 text-[10px] font-semibold text-[#d5ddd7]">
+                  {stage[1]}
+                </p>
+
+                <p class="mt-1 text-[8px] tracking-widest text-[#718078]">
+                  {stage[2]}
+                </p>
+              </div>
+
+              {index < stages.length - 1 && (
+                <div class="path-map-line">
+                  <div></div>
+                </div>
+              )}
+            </>
+          ))
+        }
+      </div>
+    </div>
+  </div>
+</section>

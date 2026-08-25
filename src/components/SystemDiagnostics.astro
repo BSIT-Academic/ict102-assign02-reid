@@ -1,0 +1,70 @@
+---
+const diagnostics = [
+  {
+    label: "NETWORK",
+    value: "MONITORED",
+    status: "ONLINE",
+  },
+  {
+    label: "THREAT DETECTION",
+    value: "ACTIVE",
+    status: "ONLINE",
+  },
+  {
+    label: "INCIDENT RESPONSE",
+    value: "READY",
+    status: "READY",
+  },
+  {
+    label: "SECURITY POSTURE",
+    value: "CONTROLLED",
+    status: "STABLE",
+  },
+];
+---
+
+<section class="border-b border-[#29352d] px-6 py-8 sm:px-10 lg:px-14">
+  <div class="mb-5 flex items-center justify-between">
+    <div class="flex items-center gap-3">
+      <span class="text-[#9bbc0f]">&gt;</span>
+
+      <span class="text-[10px] font-semibold tracking-[0.16em] text-[#718078]">
+        SYSTEM DIAGNOSTICS
+      </span>
+    </div>
+
+    <span class="text-[9px] tracking-widest text-[#718078]">
+      AUTO-CHECK
+    </span>
+  </div>
+
+  <div class="grid gap-px border border-[#29352d] bg-[#29352d] sm:grid-cols-2 lg:grid-cols-4">
+    {
+      diagnostics.map((item) => (
+        <div class="diagnostic-card bg-[#0d120f] p-5">
+          <div class="flex items-center justify-between">
+            <span class="text-[9px] tracking-[0.12em] text-[#718078]">
+              {item.label}
+            </span>
+
+            <span class="status-dot"></span>
+          </div>
+
+          <div class="mt-5">
+            <p class="text-sm text-[#d5ddd7]">
+              {item.value}
+            </p>
+
+            <p class="mt-1 text-[9px] tracking-widest text-[#9bbc0f]">
+              {item.status}
+            </p>
+          </div>
+
+          <div class="diagnostic-bar mt-5">
+            <div></div>
+          </div>
+        </div>
+      ))
+    }
+  </div>
+</section>

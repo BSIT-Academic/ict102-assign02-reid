@@ -1,0 +1,314 @@
+---
+const stages = [
+  {
+    phase: "01",
+    period: "BSIT YEARS 1–2",
+    title: "BUILD THE FOUNDATION",
+    objective:
+      "Develop the fundamental computing, networking, programming, and cybersecurity knowledge needed for later specialization.",
+    skills: [
+      "Computer systems",
+      "Networking fundamentals",
+      "Programming",
+      "Problem solving",
+      "Cybersecurity fundamentals",
+      "Network security",
+      "Cryptography fundamentals",
+    ],
+    actions: [
+      "Learn programming fundamentals",
+      "Understand computer networks",
+      "Develop foundational cybersecurity knowledge",
+      "Learn source control",
+      "Understand project management",
+      "Learn CI/CD concepts",
+    ],
+    certifications: [
+      "CompTIA A+",
+      "CompTIA Network+",
+    ],
+  },
+
+  {
+    phase: "02",
+    period: "BSIT YEARS 3–4",
+    title: "SPECIALIZE IN SECURITY",
+    objective:
+      "Shift from general IT foundations toward advanced networking, cybersecurity, ethical hacking, and information assurance.",
+    skills: [
+      "Advanced routing",
+      "Cryptography",
+      "Ethical hacking",
+      "Information assurance",
+      "Security analysis",
+      "Penetration testing",
+    ],
+    actions: [
+      "Complete CTF challenges",
+      "Build security-focused projects",
+      "Collaborate on real-world projects",
+      "Follow current security trends",
+      "Explore AI, blockchain, and IoT security",
+    ],
+    certifications: [
+      "CompTIA Security+",
+      "Cisco CCST",
+    ],
+  },
+
+  {
+    phase: "03",
+    period: "BSIT YEAR 4 - INTERNSHIP / OJT",
+    title: "GAIN REAL EXPERIENCE",
+    objective:
+      "Apply classroom knowledge in a professional environment and learn how security work is performed inside an organization.",
+    skills: [
+      "Professional communication",
+      "Team collaboration",
+      "Security operations",
+      "Incident handling",
+      "Documentation",
+      "Workplace problem solving",
+    ],
+    actions: [
+      "Complete OJT / internship",
+      "Work with IT professionals",
+      "Observe security operations",
+      "Apply technical knowledge",
+      "Build professional relationships",
+    ],
+    certifications: [
+      "Continue relevant certifications",
+    ],
+  },
+
+  {
+    phase: "04",
+    period: "AFTER GRADUATION",
+    title: "ENTER THE IT WORKFORCE",
+    objective:
+      "Gain professional experience through foundational IT roles while deliberately moving toward cybersecurity.",
+    skills: [
+      "IT support",
+      "Network operations",
+      "System administration",
+      "Troubleshooting",
+      "Enterprise infrastructure",
+      "Security awareness",
+    ],
+    actions: [
+      "Apply for foundational IT roles",
+      "Shadow security teams",
+      "Express interest in data defense",
+      "Continue CTFs and security projects",
+      "Participate in professional communities",
+      "Build a professional network",
+    ],
+    certifications: [
+      "Advanced industry certifications",
+      "Optional Master's degree",
+    ],
+  },
+
+  {
+    phase: "05",
+    period: "SECURITY OPERATIONS",
+    title: "JUNIOR SOC ANALYST",
+    objective:
+      "Enter a dedicated security role and build practical experience monitoring and responding to threats.",
+    skills: [
+      "Security monitoring",
+      "SIEM",
+      "Alert investigation",
+      "Threat analysis",
+      "Incident escalation",
+      "Incident response",
+    ],
+    actions: [
+      "Monitor security alerts",
+      "Investigate suspicious activity",
+      "Escalate incidents",
+      "Document findings",
+      "Work alongside senior analysts",
+      "Develop operational experience",
+    ],
+    certifications: [
+      "CompTIA CySA+",
+      "ISC2 Certified in Cybersecurity",
+    ],
+  },
+
+  {
+    phase: "06",
+    period: "TARGET ROLE",
+    title: "CYBERSECURITY ANALYST",
+    objective:
+      "Progress into the target career by combining technical knowledge, security operations experience, and professional development.",
+    skills: [
+      "Threat intelligence",
+      "Incident response",
+      "Risk mitigation",
+      "Security analysis",
+      "Vulnerability assessment",
+      "Security operations",
+    ],
+    actions: [
+      "Analyze security threats",
+      "Respond to incidents",
+      "Assess vulnerabilities",
+      "Improve security controls",
+      "Contribute to security policies",
+      "Continue professional development",
+    ],
+    certifications: [
+      "GSEC",
+      "OSCP",
+      "CISSP",
+      "CEH",
+      "CISM",
+    ],
+  },
+];
+---
+
+<section
+  id="pathway"
+  class="border-b border-[#29352d] px-6 py-16 sm:px-10 lg:px-14"
+>
+  <div class="mb-10 flex items-center justify-between border-b border-[#29352d] pb-3">
+    <div class="flex items-center gap-3">
+      <span class="text-[#9bbc0f]">&gt;</span>
+
+      <h2 class="text-xs font-semibold tracking-[0.16em] text-[#9bbc0f]">
+        MODULE: CAREER PATHWAY
+      </h2>
+    </div>
+
+    <span class="hidden text-[10px] tracking-widest text-[#718078] sm:block">
+      PATH-009
+    </span>
+  </div>
+
+  <div class="mb-12 max-w-3xl">
+    <p class="text-sm leading-8 text-[#8d9991]">
+      The pathway below shows a progression from the BSIT foundation toward
+      cybersecurity operations and the target Cybersecurity Analyst role.
+      Each stage focuses on developing a combination of technical knowledge,
+      practical experience, certifications, and professional skills.
+    </p>
+  </div>
+
+  <div class="relative">
+    <div
+      class="absolute bottom-0 left-[19px] top-0 hidden w-px bg-[#29352d] lg:block"
+    ></div>
+
+    <div class="space-y-8">
+      {
+        stages.map((stage) => (
+          <article class="pathway-node group relative grid gap-5 lg:grid-cols-[40px_1fr]">
+            <div class="pathway-number relative z-10 flex h-10 w-10 items-center justify-center border border-[#3d5143] bg-[#101612] text-[10px] font-semibold text-[#9bbc0f] transition group-hover:border-[#9bbc0f] group-hover:bg-[#9bbc0f] group-hover:text-[#080b09]">
+              {stage.phase}
+            </div>
+
+            <div class="pathway-panel border border-[#29352d] bg-[#101612]">
+              <div class="border-b border-[#29352d] p-6">
+                <div class="flex flex-col gap-3 sm:flex-row sm:items-start sm:justify-between">
+                  <div>
+                    <p class="text-[9px] tracking-[0.16em] text-[#718078]">
+                      {stage.period}
+                    </p>
+
+                    <h3 class="mt-2 text-xl font-medium text-[#d5ddd7]">
+                      {stage.title}
+                    </h3>
+                  </div>
+
+                  <span class="border border-[#3d5143] px-3 py-1 text-[9px] tracking-widest text-[#9bbc0f]">
+                    PHASE {stage.phase}
+                  </span>
+                </div>
+
+                <p class="mt-5 max-w-3xl text-xs leading-7 text-[#8d9991]">
+                  {stage.objective}
+                </p>
+              </div>
+
+              <div class="grid gap-px bg-[#29352d] md:grid-cols-3">
+                <div class="bg-[#0d120f] p-5">
+                  <h4 class="text-[9px] tracking-[0.14em] text-[#718078]">
+                    SKILLS TO DEVELOP
+                  </h4>
+
+                  <ul class="mt-4 space-y-2">
+                    {
+                      stage.skills.map((skill) => (
+                        <li class="flex gap-2 text-[11px] text-[#a8b3ac]">
+                          <span class="text-[#9bbc0f]">›</span>
+                          {skill}
+                        </li>
+                      ))
+                    }
+                  </ul>
+                </div>
+
+                <div class="bg-[#0d120f] p-5">
+                  <h4 class="text-[9px] tracking-[0.14em] text-[#718078]">
+                    ACTIONS
+                  </h4>
+
+                  <ul class="mt-4 space-y-2">
+                    {
+                      stage.actions.map((action) => (
+                        <li class="flex gap-2 text-[11px] text-[#a8b3ac]">
+                          <span class="text-[#9bbc0f]">›</span>
+                          {action}
+                        </li>
+                      ))
+                    }
+                  </ul>
+                </div>
+
+                <div class="bg-[#0d120f] p-5">
+                  <h4 class="text-[9px] tracking-[0.14em] text-[#718078]">
+                    CERTIFICATION / MILESTONE
+                  </h4>
+
+                  <ul class="mt-4 space-y-2">
+                    {
+                      stage.certifications.map((certification) => (
+                        <li class="flex gap-2 text-[11px] text-[#a8b3ac]">
+                          <span class="text-[#d6a84f]">◆</span>
+                          {certification}
+                        </li>
+                      ))
+                    }
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </article>
+        ))
+      }
+    </div>
+  </div>
+
+  <div class="mt-10 border border-[#3d5143] bg-[#0d120f] p-6">
+    <div class="flex flex-col gap-4 lg:flex-row lg:items-center lg:justify-between">
+      <div>
+        <p class="text-[9px] tracking-[0.14em] text-[#718078]">
+          LONG-TERM CAREER OPTIONS
+        </p>
+
+        <p class="mt-3 text-sm text-[#d5ddd7]">
+          Cybersecurity Consultant · Penetration & Vulnerability Tester ·
+          Cybersecurity Manager · Cybersecurity Engineer · Cybersecurity Architect
+        </p>
+      </div>
+
+      <span class="shrink-0 text-xs text-[#9bbc0f]">
+        PATHWAY: ACTIVE
+      </span>
+    </div>
+  </div>
+</section>

@@ -115,3 +115,10 @@ https://www.isc2.org/Insights/2024/02/cybersecurity-career-paths-navigating-the-
 https://www.isc2.org/certifications/cc
 https://www.pluralsight.com/resources/blog/cybersecurity/cybersecurity-career-guide-2025
 https://www.nu.edu/blog/essential-soft-and-hard-skills-for-cybersecurity-professionals/
+
+
+IMAGE Sources:
+https://itsfoss.com/cool-retro-term/ for the cool-retro-map.webp
+https://www.forbes.com/sites/moorinsights/2020/11/19/rackspace-technology-charges-the-hill-on-security-in-a-multicloud-world/ and https://www.linkedin.com/pulse/main-duties-responsibilities-soc-analyst-what-motivated-kumar for soc-anayst.jpeg
+
+Network Rack is from https://www.linkedin.com/pulse/main-duties-responsibilities-soc-analyst-what-motivated-kumar
