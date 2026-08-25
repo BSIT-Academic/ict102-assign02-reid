@@ -1,0 +1,117 @@
+1) What is the Job Title?
+
+Common Job titles are Junior/Senior Security Operations Center (SOC) Analyst, Information Security Analyst, Cyber Threat Intelligence Analyst, Incident Responce Analyst. They primarily depend on specific tasks or role, but all fall under a CyberSecurity Analyst as a whole.
+
+2) What does this IT profession do?
+CyberSecurity Analysts are generally protecting an organizaition's digital assets, networks, and systems from cyber threats. This includes identifying, assessting, and mitigating risks, responding to security incidents, and developing and implementing security policies and procedures. CyberSecurity Analysts may also be responsible for conducting security audits, vulnerability assessments, and penetration testing to identify potential security vulnerabilities and weaknesses.
+
+
+
+3)What are the Common Responsibilities?
+
+The Common responibilities really vary based on role, however the core of all of them is monitoring, and managing threats and incidents. For more specific responsibilties, here are some examples:
+A Junior SOC Analyst will monitor security alerts, investigage potential threats, and escalate incidents to the senior team. A Senior SOC Analyst will have more responsibilities such as developing security policies, conducting security assessments, and training team members. Meanwhile a Cyber Threat Inteligence Analyst will analyze and interpret security data to identify potential threats and develop strategies to mitigate them. They may also work with other teams such as IT, HR, and legal to develop and implement security policies and procedures. An Incident Responce Analyst will work to quickly identify and respond to security incidents, including investigating the cause of the incident, containing the incident, and mitigating the impact. They may also work with other teams such as IT, HR, and legal to develop and implement security policies and procedures.
+
+
+4) What are the technical skills required for this profession?
+The technical skills required for this profession include knowledge of cybersecurity, incident response, threat intelligence, and IT infrastructure, as well as experiene with networking, operating systems like headless linux, windows server, and software. They may also require knowledge of programming languages such as Bash or Powershell, Python, Java, and C++, as well as tools such as SIEM (Security Information and Event Management) systems, network monitoring tools, and vulnerability scanners.
+
+5) What are the soft skills required for this profession?
+The soft skills required for this profession include strong analytical skills, problem-solving abilities, attention to detail, communication skills, and the ability to work well.
+
+
+6) What Degree/Coruse is commonly associated with this career?
+
+The degree commonly associated with this career is a Bachelor's degree in Computer Science, Information Systems, or a related field. Additionally, some employers may require a Master's degree in Cybersecurity or a related field.
+
+7) What Certifications may be useful?
+There are so many various certifications that could apply to this career, but some are more directed or specific to the role and are more commonly held or required. CompTIA A+, CompTIA Security+, CompTIA CySA+, GIAC Security Essentials (GSEC), ISC2 Certified in CyberSecurity (CC), Offensive Security Certified Professional (OSCP)
+Some more advanced ones are: Certified Information Systems Security Professional (CISSP), Certified Ethical Hacker (CEH), Ceritifed Information Security Manager (CISM).
+Some other common certificates held but are not specific to this role but as a IT Professional in general include:
+CompTIA A+, CompTIA Network+, CompTIA Server+, Azure Certified Administrator, AWS Certified Associate, Google Cloud Ceritifed Professional, Cisco Certified Network Associate (CCNA), Cisco Certified Network Professional (CCNP).
+
+8) What Software/Tools/Technologies are commonly used?
+The software/tools/technologies commonly used in this career include:
+- Operating systems: Windows, macOS, Linux
+- Programming languages: Python, Java, C++, JavaScript, Ruby, etc.
+- Version control systems: Git, SVN, etc.
+- Project management tools: Jira, Trello, Asana, etc.
+- Continuous integration/continuous deployment (CI/CD) tools: Jenkins, GitLab CI/CD, CircleCI, etc.
+- DevOps tools: Docker, Kubernetes, Jenkins, etc.
+- Testing frameworks: Selenium, JUnit, PyTest, etc.
+- Databases: MySQL, PostgreSQL, MongoDB, Oracle, SQL Server
+- Data analysis tools: Python libraries like Pandas, NumPy, Matplotlib, Seaborn, etc.
+- Data warehousing and analytics tools: SQL, Hive, Spark, etc.
+- Data visualization tools: Tableau, Power BI, etc.
+- Web development frameworks: React, Angular, Vue.js, etc.
+- Cloud computing platforms: AWS, Azure, Google Cloud, etc.
+- Network protocols: TCP/IP, HTTP, HTTPS, SSH, etc.
+- Security tools: Firewalls, intrusion detection systems (IDS), vulnerability scanners, etc.
+- Network security tools: Network monitoring tools, network scanning tools, etc.
+- Cloud security tools: AWS Security, Azure Security, Google Cloud Security, etc.
+- Incident response tools: Incident response frameworks, incident response tools,
+- Machine learning frameworks: TensorFlow, PyTorch, Keras, etc.
+
+
+9) What Companies or industries hire this professional?
+- Government agencies: Federal, state, and local governments
+- Private companies: Large and small businesses
+- Non-profit organizations: Non-profit organizations
+- Financial institutions: Banks, credit unions, and other financial institutions
+- Healthcare organizations: Hospitals, clinics, and other healthcare providers
+- Education institutions: Universities, colleges
+
+10) What is the Possible Career Progession?
+As a CyberSecurity Analyst is generally a mid-level role, the progression could go towards being a CyberSecurity Consultant, Penetration & Vulnerability Tester, or progress upward to what would be senior or advanced roles of Cyber Security Manager, Cyber Security Engineer, or Cyber Security Architect.
+
+PART B) Career Pathway
+
+BSIT 1st-2nd Year:
+- Learning the basics of computer systems and networks
+- Understanding the principles of cybersecurity
+- Developing problem-solving skills
+- Developing technical skills in areas such as programming, network security, and cryptography
+- Study and obtain some entry level IT certifications to validate base knoweldge outside of the classroom
+  eg. CompTIA A+, CompTIA Network+
+- Learn programming, source control, project management, CI/CD pipelines.
+
+BSIT 3rd-4th Year:
+- Pivot Focus towards advanced routing, cryptography, ethical hacking, and information assurance electives.
+- Complete online CTF challenges to enhance their skills in ethical hacking and penetration testing.
+- Gain hands-on experience by working on real-world projects and collaborating with other professionals in the field.
+- Develop a strong understanding of the latest security trends and technologies, including AI, blockchain, and IoT.
+- Earn some Industry Certifications to demonstrate their expertise in the field.
+  eg. CompTIA Security+, Cisco Certified Support Technician (CCST)
+- Intership/OJT
+
+After Degree
+- Optional: Work towards a Masters degree in BSIT
+- Enter the Workforce in foundational roles like: Technical Support, network operations roles as CyberSecurity Analysts straight from University is rare.
+- Shadow Security Teams and express interest in corporate data defense
+- Continue CTFS and bug bounties and the like, participate in online forums, build a online network and reputaition.
+- Complete and aquire more advanved and industry standard certifications.
+
+CyberSecurity Analyst:
+- Apply for Junior SOC analyst or other positions and work your way towards CyberSecurity Anaylst or various other titles related to being a CyberSecurity professional.
+
+
+
+SOURCES:
+
+https://www.bls.gov/ooh/computer-and-information-technology/information-security-analysts.htm
+https://niccs.cisa.gov/tools/nice-framework/work-role/data-analysis
+https://www.cyberseek.org/pathway.html
+https://www.comptia.org/en-us/blog/the-comptia-cybersecurity-career-pathway-employable-skills-found-here/
+https://www.comptia.org/en-us/explore-careers/job-roles/cybersecurity-analyst/
+https://www.netacad.com/career-paths/splunk-cybersecurity-defense-analyst
+https://www.coursera.org/articles/cybersecurity-analyst-job-guide
+https://www.wgu.edu/career-guide/information-technology/cybersecurity-analyst-career.html
+https://www.edx.org/become/how-to-become-a-cybersecurity-analyst
+
+Additional Sources:
+https://www.sans.org/mlp/roadmap-download
+https://www.sans.org/security-resources
+https://www.isc2.org/Insights/2024/02/cybersecurity-career-paths-navigating-the-options
+https://www.isc2.org/certifications/cc
+https://www.pluralsight.com/resources/blog/cybersecurity/cybersecurity-career-guide-2025
+https://www.nu.edu/blog/essential-soft-and-hard-skills-for-cybersecurity-professionals/

@@ -1,0 +1,71 @@
+---
+const sources = [
+  {
+    name: "U.S. Bureau of Labor Statistics",
+    url: "https://www.bls.gov/ooh/computer-and-information-technology/information-security-analysts.htm",
+  },
+  {
+    name: "CyberSeek",
+    url: "https://www.cyberseek.org/pathway.html",
+  },
+  {
+    name: "CompTIA — Cybersecurity Career Pathway",
+    url: "https://www.comptia.org/en-us/blog/the-comptia-cybersecurity-career-pathway-employable-skills-found-here/",
+  },
+  {
+    name: "CompTIA — Cybersecurity Analyst",
+    url: "https://www.comptia.org/en-us/explore-careers/job-roles/cybersecurity-analyst/",
+  },
+  {
+    name: "ISC2 — Certified in Cybersecurity",
+    url: "https://www.isc2.org/certifications/cc",
+  },
+  {
+    name: "SANS Security Resources",
+    url: "https://www.sans.org/security-resources",
+  },
+];
+---
+
+<section id="sources" class="border-b border-[#29352d] px-6 py-16 sm:px-10 lg:px-14">
+  <div class="mb-10 flex items-center justify-between border-b border-[#29352d] pb-3">
+    <div class="flex items-center gap-3">
+      <span class="text-[#9bbc0f]">&gt;</span>
+      <h2 class="text-xs font-semibold tracking-[0.16em] text-[#9bbc0f]">
+        MODULE: SOURCE DATABASE
+      </h2>
+    </div>
+
+    <span class="hidden text-[10px] tracking-widest text-[#718078] sm:block">
+      SRC-008
+    </span>
+  </div>
+
+  <div class="space-y-2">
+    {
+      sources.map((source, index) => (
+        <a
+          href={source.url}
+          target="_blank"
+          rel="noopener noreferrer"
+          class="group flex flex-col gap-2 border border-[#29352d] bg-[#101612] p-4 transition hover:border-[#3d5143] sm:flex-row sm:items-center"
+        >
+          <span class="text-[10px] text-[#718078]">
+            [{String(index + 1).padStart(2, "0")}]
+          </span>
+
+          <span class="flex-1 text-xs text-[#a8b3ac] group-hover:text-[#d5ddd7]">
+            {source.name}
+          </span>
+
+          <span class="text-[10px] text-[#718078]">
+            EXTERNAL ↗
+          </span>
+        </a>
+      ))
+    }
+  </div>
+  <div class="mt-4">
+    <p class="italic">Testing</p>
+  </div>
+</section>
